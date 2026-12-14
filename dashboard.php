@@ -7,7 +7,7 @@ if (!isset($_SESSION['login'])) {
     exit;
 }
 
-function aman($data) {
+function aman(string $data): string {
     return htmlspecialchars($data, ENT_QUOTES, 'UTF-8');
 }
 
